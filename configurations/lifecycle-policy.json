@@ -1,0 +1,22 @@
+{
+  "Rules": [
+    {
+      "ID": "ArchiveDataLifecycle",
+      "Status": "Enabled",
+      "Filter": {
+        "Prefix": "archive/"
+      },
+      "Transitions": [
+        {
+          "Days": 30,
+          "StorageClass": "STANDARD_IA"
+        },
+        {
+          "Days": 90,
+          "StorageClass": "GLACIER"
+        }
+      ]
+    }
+  ]
+}
+S3 lifecycle transition policy
